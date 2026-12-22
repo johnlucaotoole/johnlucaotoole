@@ -11,7 +11,7 @@ I focus on **offensive and defensive security**: penetration testing, web applic
 - **Tools:** Kali Linux, Burp Suite, Nmap, Wireshark, Netcat, VirtualBox, Docker, Ollama
 
 ### 📂 Featured projects
-- **[owasp-juice-shop-pentest](https://github.com/johnlucaotoole/owasp-juice-shop-pentest)** — Hands-on lab phase of my AI Red Team vs. AI Blue Team capstone: five web attacks confirmed by hand, with a proxy/WAF defense deployed for each.
+- **[owasp-juice-shop-pentest](https://github.com/johnlucaotoole/owasp-juice-shop-pentest)** — Red Team vs. Blue Team penetration test: five web attacks, and the proxy/WAF defense deployed against each one.
 - **[ai-helpdesk-security-assessment](https://github.com/johnlucaotoole/ai-helpdesk-security-assessment)** — Security testing of a local LLM help-desk app: access control and prompt-injection findings.
 - **[reverse-shell-in-c](https://github.com/johnlucaotoole/reverse-shell-in-c)** — An educational walkthrough of how a Linux reverse shell works and how defenders stop it.
 
